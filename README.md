@@ -11,4 +11,4 @@ Syntax highlighting and indentation support for the C4 language.
 
 ### Using vim-plug
 ```vim
-Plug 'your-username/c4-vim'
+Plug 'Murchoid/c4-vim'
